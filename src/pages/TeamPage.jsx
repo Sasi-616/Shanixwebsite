@@ -70,8 +70,8 @@ export default function TeamPage() {
                     <p className="mt-1 mb-0 text-sm text-white/75">{m.role}</p>
                   </div>
                   <Link
-                    to="/contact"
-                    aria-label={`Connect with ${m.name}`}
+                    to={`/team/${m.slug}`}
+                    aria-label={`View ${m.name}'s profile`}
                     className="grid size-10 shrink-0 place-items-center rounded-full bg-white/15 text-white transition-colors hover:bg-primary hover:text-ink"
                   >
                     <svg

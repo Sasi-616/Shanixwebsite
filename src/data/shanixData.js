@@ -166,12 +166,90 @@ export const FAQS = [
 ];
 
 export const TEAM_MEMBERS = [
-  { name: 'Sasank Chowdary. M', role: 'Founder and Chief Executive Officer', img: '/images/shanix/team/ceo.jpeg', bio: 'Leads business direction, client vision, long-term growth planning, and the overall standards that shape how Shanix operates and scales.', tags: ['Vision', 'Growth', 'Leadership'] },
-  { name: 'Bhupal Readdy. I', role: 'Chief Operating Officer', img: '/images/shanix/team/coo.jpeg', bio: 'Oversees delivery planning, internal coordination, project discipline, and the operational structure that keeps every account moving on time.', tags: ['Operations', 'Delivery', 'Client Flow'] },
-  { name: 'Syam Prasad .B', role: 'Co-Founder and Chief Marketing Officer', img: '/images/shanix/team/cmo.jpeg', bio: 'Leads campaign direction, growth planning, channel prioritization, and performance decisions across organic and paid marketing efforts.', tags: ['Brand Growth', 'Campaigns', 'Performance'] },
-  { name: 'Sowkya .B', role: 'Delivery and Coordination Lead', img: '/images/shanix/team/teamlead1.jpeg', bio: 'Keeps production handoffs, review cycles, approvals, and daily execution organized so campaigns and builds move without bottlenecks.', tags: ['Execution', 'Coordination', 'Review Cycles'] },
-  { name: 'Hari Priya .P', role: 'People and Culture Lead', img: '/images/shanix/team/hr1.jpeg', bio: 'Supports hiring coordination, internal team communication, people processes, and the culture systems that keep the team stable as work grows.', tags: ['People', 'Culture', 'Hiring'] },
-  { name: 'Harshith Chowdary', role: 'Client Relations Associate', img: '/images/shanix/team/cra1.jpeg', bio: 'Supports client communication, relationship continuity, follow-ups, and account coordination so every active brand stays informed and aligned.', tags: ['Client Relations', 'Follow-Ups', 'Account Support'] },
+  {
+    slug: 'sasank-chowdary',
+    name: 'Sasank Chowdary. M',
+    role: 'Founder and Chief Executive Officer',
+    img: '/images/shanix/team/ceo.jpeg',
+    bio: 'Leads business direction, client vision, long-term growth planning, and the overall standards that shape how Shanix operates and scales.',
+    tags: ['Vision', 'Growth', 'Leadership'],
+    responsibilities: [
+      'Defines long-term agency strategy and client partnership standards',
+      'Guides digital transformation roadmaps for institutions and growing businesses',
+      'Oversees official partner alignment with Razorpay and Microsoft Education',
+      'Mentors cross-functional leadership across marketing, design, and engineering',
+    ],
+  },
+  {
+    slug: 'bhupal-readdy',
+    name: 'Bhupal Readdy. I',
+    role: 'Chief Operating Officer',
+    img: '/images/shanix/team/coo.jpeg',
+    bio: 'Oversees delivery planning, internal coordination, project discipline, and the operational structure that keeps every account moving on time.',
+    tags: ['Operations', 'Delivery', 'Client Flow'],
+    responsibilities: [
+      'Structures end-to-end delivery pipelines across 17+ in-house services',
+      'Maintains 3–5 day project kickoff timelines and milestone accountability',
+      'Coordinates cross-team handoffs between creative, web, and performance teams',
+      'Ensures SLA compliance and post-launch operational continuity',
+    ],
+  },
+  {
+    slug: 'syam-prasad',
+    name: 'Syam Prasad .B',
+    role: 'Co-Founder and Chief Marketing Officer',
+    img: '/images/shanix/team/cmo.jpeg',
+    bio: 'Leads campaign direction, growth planning, channel prioritization, and performance decisions across organic and paid marketing efforts.',
+    tags: ['Brand Growth', 'Campaigns', 'Performance'],
+    responsibilities: [
+      'Architects full-funnel SEO, Google Ads, Meta Ads, and LinkedIn Ads strategies',
+      'Aligns brand messaging and creative direction with measurable conversion goals',
+      'Leads performance reviews, ROAS optimization, and growth reporting',
+      'Drives industry-specific playbooks across education, food, agri-tech, and healthcare',
+    ],
+  },
+  {
+    slug: 'sowkya',
+    name: 'Sowkya .B',
+    role: 'Delivery and Coordination Lead',
+    img: '/images/shanix/team/teamlead1.jpeg',
+    bio: 'Keeps production handoffs, review cycles, approvals, and daily execution organized so campaigns and builds move without bottlenecks.',
+    tags: ['Execution', 'Coordination', 'Review Cycles'],
+    responsibilities: [
+      'Manages daily production schedules across design, video, and development',
+      'Coordinates client review cycles, revisions, and timely sign-offs',
+      'Eliminates delivery bottlenecks with structured internal QA checkpoints',
+      'Tracks sprint progress and weekly client status updates',
+    ],
+  },
+  {
+    slug: 'hari-priya',
+    name: 'Hari Priya .P',
+    role: 'People and Culture Lead',
+    img: '/images/shanix/team/hr1.jpeg',
+    bio: 'Supports hiring coordination, internal team communication, people processes, and the culture systems that keep the team stable as work grows.',
+    tags: ['People', 'Culture', 'Hiring'],
+    responsibilities: [
+      'Leads recruitment across performance marketing, design, web, and analytics tracks',
+      'Supports onboarding, cross-team collaboration, and skill development',
+      'Maintains internal communication rhythm and team well-being',
+      'Builds scalable people processes for 100% in-house execution',
+    ],
+  },
+  {
+    slug: 'harshith-chowdary',
+    name: 'Harshith Chowdary',
+    role: 'Client Relations Associate',
+    img: '/images/shanix/team/cra1.jpeg',
+    bio: 'Supports client communication, relationship continuity, follow-ups, and account coordination so every active brand stays informed and aligned.',
+    tags: ['Client Relations', 'Follow-Ups', 'Account Support'],
+    responsibilities: [
+      'Serves as a dedicated point of contact for active client accounts',
+      'Coordinates onboarding checklists, feedback loops, and scheduled check-ins',
+      'Ensures 24-hour enquiry response cycles and transparent communication',
+      'Aligns client requirements with internal delivery and reporting teams',
+    ],
+  },
 ];
 
 export const CAREER_ROLES = [

@@ -3,6 +3,7 @@ import MainLayout from './layouts/MainLayout';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import TeamPage from './pages/TeamPage';
+import TeamMemberPage from './pages/TeamMemberPage';
 import CareersPage from './pages/CareersPage';
 import ServicesPage from './pages/ServicesPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="/about.html" element={<Navigate to="/about" replace />} />
 
           <Route path="/team" element={<TeamPage />} />
+          <Route path="/team/:slug" element={<TeamMemberPage />} />
           <Route path="/team.html" element={<Navigate to="/team" replace />} />
 
           <Route path="/careers" element={<CareersPage />} />
