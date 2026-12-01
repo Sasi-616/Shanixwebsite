@@ -1,22 +1,35 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { PROJECTS } from '../data/shanixData';
+import { PROJECTS, TOOL_LOGOS } from '../data/shanixData';
 import { ArrowRightIcon } from '../components/Icons';
 import PortfolioSection from '../components/PortfolioSection';
+import TestimonialsSection from '../components/TestimonialsSection';
 import CtaBanner from '../components/CtaBanner';
 
 const DOT_COLORS = ['bg-info', 'bg-danger', 'bg-secondary'];
 
 const GRID_FILTERS = [
-  { key: 'all', label: 'All Projects' },
-  { key: 'education', label: 'Education & Tech' },
-  { key: 'marketing', label: 'Marketing & Health' },
-  { key: 'trade', label: 'Agri & Trade' },
+  { key: 'all', label: 'All Projects [9]' },
+  { key: 'education', label: 'Education & Tech [4]' },
+  { key: 'marketing', label: 'Marketing & Health [3]' },
+  { key: 'trade', label: 'Agri & Trade [2]' },
 ];
 
 export default function PortfolioPage() {
   const [gridFilter, setGridFilter] = useState('all');
+  const [selectedProject, setSelectedProject] = useState(null);
   const filteredProjects = PROJECTS.filter((p) => gridFilter === 'all' || p.catKey === gridFilter);
+
+  useEffect(() => {
+    if (!selectedProject) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setSelectedProject(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [selectedProject]);
+
+  const spotlight = PROJECTS[0];
 
   return (
     <main>
@@ -32,7 +45,7 @@ export default function PortfolioPage() {
             </h1>
             <p className="mt-5 mb-0 max-w-[36rem] text-base leading-[1.8] text-subtle">
               Genuine work delivered in-house for universities, food brands, agri-tech innovators,
-              healthcare specialists, and international trade enterprises across India.
+              and international trade enterprises across India.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-6">
               <Link to="/contact" className="btn btn-neutral gap-3">
@@ -58,6 +71,56 @@ export default function PortfolioPage() {
               <p className="mt-4 mb-0 text-sm text-subtle">
                 Industries served with 100% in-house execution
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Case Study Spotlight */}
+      <section className="mx-auto max-w-(--container-page) px-5 pb-12 md:px-10 xl:px-20">
+        <div
+          className="grid gap-8 rounded-[2rem] bg-white p-8 sm:p-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] items-center"
+          data-reveal
+        >
+          <div className="flex h-64 items-center justify-center rounded-3xl bg-default p-8">
+            <img
+              src={spotlight.img}
+              alt={spotlight.title}
+              className="max-h-40 w-auto object-contain"
+            />
+          </div>
+          <div>
+            <div className="flex items-center gap-3">
+              <span className="size-3.5 rounded-full bg-primary" aria-hidden="true" />
+              <span className="text-sm font-semibold uppercase tracking-wider text-primary-darker">
+                Featured Case Study · {spotlight.catLabel}
+              </span>
+            </div>
+            <h2 className="display mt-3 mb-0 text-[clamp(2rem,1rem+2.5vw,3rem)]">
+              {spotlight.title}
+            </h2>
+            <p className="mt-4 mb-0 text-base leading-[1.8] text-subtle">{spotlight.desc}</p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {spotlight.scope.map((item) => (
+                <span
+                  key={item}
+                  className="rounded-full bg-default px-4 py-1.5 text-xs font-semibold text-default"
+                >
+                  {item}
+                </span>
+              ))}
+            </div>
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <button
+                type="button"
+                onClick={() => setSelectedProject(spotlight)}
+                className="btn btn-neutral gap-3"
+              >
+                View Case Details <ArrowRightIcon />
+              </button>
+              <Link to="/contact" className="link-underline text-default">
+                Start Similar Project
+              </Link>
             </div>
           </div>
         </div>
@@ -121,12 +184,13 @@ export default function PortfolioPage() {
               </div>
 
               <h3 className="heading mt-6 mb-0 text-[1.375rem] leading-[1.3]">
-                <Link
-                  to="/contact"
-                  className="text-default no-underline after:absolute after:inset-0 hover:text-default"
+                <button
+                  type="button"
+                  onClick={() => setSelectedProject(project)}
+                  className="text-start text-default bg-transparent border-0 p-0 cursor-pointer after:absolute after:inset-0"
                 >
                   {project.title}
-                </Link>
+                </button>
               </h3>
 
               <div className="mt-auto flex items-end justify-between gap-4 pt-5">
@@ -143,7 +207,94 @@ export default function PortfolioPage() {
         </div>
       </section>
 
+      <TestimonialsSection />
       <CtaBanner />
+
+      {/* Interactive Case Study Detail Modal */}
+      {selectedProject && (
+        <div
+          className="fixed inset-0 z-[1060] flex items-center justify-center bg-ink/65 p-4 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="case-modal-title"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setSelectedProject(null);
+          }}
+        >
+          <div className="relative w-full max-w-2xl rounded-[2rem] bg-white p-6 sm:p-10 shadow-[0_2rem_4rem_rgb(1_2_5/0.35)] max-h-[90vh] overflow-y-auto">
+            <button
+              type="button"
+              onClick={() => setSelectedProject(null)}
+              aria-label="Close case study"
+              className="btn btn-circle btn-outline-neutral absolute top-5 right-5 size-10"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+
+            <div className="flex items-center gap-4 pe-12">
+              <div className="flex size-16 shrink-0 items-center justify-center rounded-2xl bg-default p-2.5">
+                <img src={selectedProject.img} alt={selectedProject.title} className="max-h-11 w-auto object-contain" />
+              </div>
+              <div>
+                <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-primary-darker">
+                  {selectedProject.catLabel}
+                </p>
+                <h3 id="case-modal-title" className="heading mb-0 text-2xl sm:text-3xl">
+                  {selectedProject.title}
+                </h3>
+              </div>
+            </div>
+
+            <p className="mt-5 mb-0 text-base leading-[1.7] text-subtle">{selectedProject.desc}</p>
+
+            <div className="mt-6 rounded-3xl bg-default p-6">
+              <h4 className="heading mb-3 text-base font-semibold">Scope Delivered</h4>
+              <ul className="mb-0 grid gap-2 sm:grid-cols-2 ps-0 list-none text-sm text-default">
+                {selectedProject.scope.map((s) => (
+                  <li key={s}>✓ {s}</li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-6">
+              <h4 className="heading mb-3 text-base font-semibold">Tools &amp; Platforms Used</h4>
+              <div className="flex flex-wrap gap-2">
+                {selectedProject.tools.map((t) => (
+                  <span
+                    key={t}
+                    className="inline-flex items-center gap-2 rounded-full bg-default px-4 py-2 text-sm font-semibold text-default"
+                  >
+                    {TOOL_LOGOS[t] && (
+                      <img src={TOOL_LOGOS[t]} alt="" width="16" height="16" className="size-4 object-contain" />
+                    )}
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <Link
+                to="/contact"
+                onClick={() => setSelectedProject(null)}
+                className="btn btn-neutral gap-3"
+              >
+                Start a Similar Project <ArrowRightIcon />
+              </Link>
+              <button
+                type="button"
+                onClick={() => setSelectedProject(null)}
+                className="btn btn-outline-neutral px-6"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 }
