@@ -62,7 +62,7 @@ export default function AboutPage() {
           </div>
           <div className="flex flex-wrap items-center gap-6">
             <div className="flex items-center gap-3 rounded-2xl bg-default px-5 py-3">
-              <img src="/images/shanix/partners/msme.svg" alt="MSME" className="h-9 w-auto object-contain" />
+              <img src="/images/shanix/partners/msme.png" alt="MSME" className="h-9 w-auto object-contain" />
               <span className="text-sm font-semibold text-default">MSME Recognised</span>
             </div>
             <div className="flex items-center gap-3 rounded-2xl bg-default px-5 py-3">

@@ -95,7 +95,7 @@ export default function HomePage() {
           </p>
           <ul className="mb-0 flex list-none flex-wrap items-center justify-center gap-5 ps-0 sm:gap-6">
             <li className="flex items-center gap-1.5 text-sm font-semibold text-default">
-              <img src="/images/shanix/partners/msme.svg" alt="MSME Govt. of India" width="28" height="28" className="h-7 w-auto object-contain" />
+              <img src="/images/shanix/partners/msme.png" alt="MSME Govt. of India" width="28" height="28" className="h-7 w-auto object-contain" />
               MSME (Gov. Recognised)
             </li>
             <li className="flex items-center gap-1.5 text-sm font-semibold text-default">
