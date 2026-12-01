@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { SERVICES } from '../data/shanixData';
 import { ArrowRightIcon } from '../components/Icons';
+import SuccessModal from '../components/SuccessModal';
 
 export default function ContactPage() {
   const [searchParams] = useSearchParams();
@@ -16,6 +17,7 @@ export default function ContactPage() {
   });
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState({ text: '', error: false });
+  const [popupMessage, setPopupMessage] = useState('');
 
   useEffect(() => {
     const requested = searchParams.get('service');
@@ -51,7 +53,8 @@ export default function ContactPage() {
       });
       const data = await res.json();
       if (!res.ok || !data.ok) throw new Error(data.error || 'Unable to submit enquiry.');
-      setStatus({ text: data.message, error: false });
+      setStatus({ text: '', error: false });
+      setPopupMessage(data.message);
       setFormData({ name: '', phone: '', email: '', company: '', service: '', budget: '', message: '' });
     } catch (err) {
       setStatus({
@@ -158,6 +161,12 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      <SuccessModal
+        open={Boolean(popupMessage)}
+        title="Enquiry Sent Successfully!"
+        message={popupMessage}
+        onClose={() => setPopupMessage('')}
+      />
     </main>
   );
 }

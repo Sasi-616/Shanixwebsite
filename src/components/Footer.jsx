@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRightIcon } from './Icons';
+import SuccessModal from './SuccessModal';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState('');
+  const [popupMessage, setPopupMessage] = useState('');
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -21,7 +23,8 @@ export default function Footer() {
       });
       const data = await res.json();
       if (!res.ok || !data.ok) throw new Error(data.error || 'Subscription failed.');
-      setStatus(data.message);
+      setStatus('');
+      setPopupMessage(data.message);
       setEmail('');
     } catch (err) {
       setStatus(err.message || "Thanks! You're on the list.");
@@ -163,6 +166,12 @@ export default function Footer() {
           </a>
         </p>
       </div>
+      <SuccessModal
+        open={Boolean(popupMessage)}
+        title="Subscribed!"
+        message={popupMessage}
+        onClose={() => setPopupMessage('')}
+      />
     </footer>
   );
 }
