@@ -12,7 +12,13 @@ export default function TestimonialsPage() {
             <article key={t.name} className="flex flex-col justify-between rounded-3xl bg-white p-8" data-reveal>
               <p className="text-base leading-[1.8] text-default mb-0">{t.quote}</p>
               <div className="mt-6 flex items-center gap-4">
-                <img src={t.img} alt={t.name} className="size-14 rounded-full bg-default p-2 object-contain border border-subtle" />
+                {t.img ? (
+                  <img src={t.img} alt={t.name} className="size-14 rounded-full bg-default p-2 object-contain border border-subtle" />
+                ) : (
+                  <span className="grid size-14 shrink-0 place-items-center rounded-full bg-ink text-base font-semibold text-primary">
+                    {t.initials}
+                  </span>
+                )}
                 <div>
                   <h3 className="mb-0 text-base font-semibold">{t.name}</h3>
                   <p className="mb-0 text-sm text-subtle">{t.role}</p>

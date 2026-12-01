@@ -172,7 +172,6 @@ export const PROJECTS = [
   { title: 'Quantum Kings', catLabel: 'Technology · Digital Strategy', catKey: 'education', img: '/images/shanix/clients/quantum-kings.png', desc: 'Technology brand positioning and digital presence support.' },
   { title: 'Amaravati Overseas', catLabel: 'International Trade · Digital Presence', catKey: 'trade', img: '/images/shanix/clients/amaravati-overseas.png', desc: 'Disciplined digital presence and trade communication execution.' },
   { title: 'Code Begun', catLabel: 'Technology · Growth & Launch', catKey: 'education', img: '/images/shanix/clients/code-begun.png', desc: 'Growth, launch support, and day-to-day digital execution.' },
-  { title: 'Shubhakruthi Medical Genetics', catLabel: 'Healthcare & Medical · Creative Support', catKey: 'marketing', img: '/images/shanix/logo.png', desc: 'Structured creative and healthcare communication workflows.' },
   { title: 'Nutrishuttle', catLabel: 'Health & Nutrition · Content & Marketing', catKey: 'marketing', img: '/images/shanix/clients/nutrishuttle.png', desc: 'Timely content delivery, campaign follow-up, and reporting.' },
 ];
 
@@ -192,7 +191,7 @@ export const TESTIMONIALS = [
   { name: 'Rayyan Learning Services', role: 'Education', quote: '“ Our campaign and admission communication became far more consistent after working with Shanix. The team handled revisions patiently and kept delivery well organized.”', img: '/images/shanix/clients/rayyan.png' },
   { name: 'Amaravati Overseas', role: 'International Trade', quote: '“ Execution stayed disciplined even when requirements evolved. Shanix kept timelines realistic, updated us regularly, and made it easier to maintain a steady digital presence.”', img: '/images/shanix/clients/amaravati-overseas.png' },
   { name: 'Nutrishuttle Pvt. Ltd', role: 'Health and Nutrition', quote: '“ What stood out most was the consistency. Content delivery, campaign follow-up, and reporting all came in on time, which gave our team much better visibility.”', img: '/images/shanix/clients/nutrishuttle.png' },
-  { name: 'Shubhakruthi Medical Genetics', role: 'Healthcare and Medical', quote: '“ We saw immediate improvement in how our creative and campaign requests were handled. There was less back-and-forth, clearer execution, and much better coordination overall.”', img: '/images/shanix/logo.png' },
+  { name: 'Shubhakruthi Medical Genetics', role: 'Healthcare and Medical', quote: '“ We saw immediate improvement in how our creative and campaign requests were handled. There was less back-and-forth, clearer execution, and much better coordination overall.”', initials: 'SM' },
   { name: 'Code Begun', role: 'Technology', quote: '“ Shanix gave us a practical, easy-to-follow process. The team was proactive, open to feedback, and dependable across both planning and day-to-day execution.”', img: '/images/shanix/clients/code-begun.png' },
 ];
 

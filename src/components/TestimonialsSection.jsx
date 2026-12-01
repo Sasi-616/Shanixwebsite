@@ -40,15 +40,21 @@ export default function TestimonialsSection() {
                 {item.quote}
               </blockquote>
               <figcaption className="mt-10 flex items-center gap-6 lg:mt-[3.25rem]">
-                <img
-                  src={item.img}
-                  alt={item.name}
-                  loading="lazy"
-                  decoding="async"
-                  width="140"
-                  height="140"
-                  className="size-[4.375rem] rounded-full bg-white p-2 object-contain border border-subtle"
-                />
+                {item.img ? (
+                  <img
+                    src={item.img}
+                    alt={item.name}
+                    loading="lazy"
+                    decoding="async"
+                    width="140"
+                    height="140"
+                    className="size-[4.375rem] rounded-full bg-white p-2 object-contain border border-subtle"
+                  />
+                ) : (
+                  <span className="grid size-[4.375rem] shrink-0 place-items-center rounded-full bg-ink text-lg font-semibold text-primary">
+                    {item.initials}
+                  </span>
+                )}
                 <span>
                   <span className="block text-lg font-semibold tracking-[-0.02em]">{item.name}</span>
                   <span className="mt-1.5 block text-base text-subtle">{item.role}</span>

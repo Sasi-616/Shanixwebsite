@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 import { PROJECTS } from '../data/shanixData';
 
 const FILTERS = [
-  { key: 'all', label: 'All Work [10]' },
+  { key: 'all', label: 'All Work [9]' },
   { key: 'education', label: 'Education & Tech [4]' },
-  { key: 'marketing', label: 'Marketing & Health [4]' },
+  { key: 'marketing', label: 'Marketing & Health [3]' },
   { key: 'trade', label: 'Agri & Trade [2]' },
 ];
 
