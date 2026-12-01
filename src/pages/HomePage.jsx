@@ -174,12 +174,12 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="relative min-h-[18rem] lg:min-h-0">
+          <div className="relative min-h-[19rem] sm:min-h-[21rem] lg:min-h-0">
             <div className="absolute inset-0 overflow-hidden rounded-[1.75rem]">
               <img src="/images/shanix/about-partner.jpg" alt="Shanix Digital Technologies execution" loading="lazy" decoding="async" width="1800" height="840" className="size-full object-cover" />
               <span className="absolute inset-0 bg-ink/50" />
             </div>
-            <p className="relative z-1 mb-0 grid h-full content-center justify-center px-6 text-center text-[clamp(1.5rem,1rem+2vw,2.75rem)] leading-tight font-medium tracking-[0.18em] text-white uppercase">
+            <p className="relative z-1 mb-0 grid h-full content-start justify-center px-6 pt-12 text-center sm:content-center sm:pt-0 md:content-start md:pt-14 lg:content-center lg:pt-0 text-[clamp(1.25rem,0.85rem+1.8vw,2.5rem)] leading-snug font-medium tracking-[0.12em] sm:tracking-[0.18em] text-white uppercase">
               A House for Your Personalization
             </p>
             <Link
@@ -188,7 +188,7 @@ export default function HomePage() {
               aria-label="Learn more about Shanix Digital Technologies"
             >
               <span className="grid size-[8.75rem] place-items-center rounded-full bg-primary text-ink transition-transform duration-300 group-hover:scale-105">
-                <ArrowRightIcon />
+                <ArrowRightIcon size={36} />
               </span>
             </Link>
           </div>
