@@ -273,6 +273,8 @@ export const PRODUCTS = [
   {
     slug: 'flokwise',
     name: 'Flokwise',
+    logo: '/images/shanix/products/flokwise-logo.svg',
+    icon: '/images/shanix/products/flokwise-icon.svg',
     subtitle: 'India-First HR, Attendance & Payroll Software',
     desc: 'Run error-free Indian payroll & HR in 5 minutes. Automated PF, ESI, PT, TDS, GPS attendance, and NEFT bank payout files at transparent flat pricing.',
     url: 'https://flokwise.sasi-e-616.workers.dev/',

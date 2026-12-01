@@ -255,8 +255,8 @@ export default function Header() {
                   rel="noopener noreferrer"
                   style={{ '--i': 0 }}
                 >
-                  <span className="mega-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" className="shrink-0" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M9 3v18" /><path d="M9 12h12" /></svg>
+                  <span className="mega-icon bg-white border border-subtle p-1.5">
+                    <img src="/images/shanix/products/flokwise-icon.svg" alt="Flokwise" width="24" height="24" className="size-6 object-contain" />
                   </span>
                   <span className="min-w-0 grow">
                     <span className="block font-semibold tracking-[-0.02em] text-default">Flokwise</span>

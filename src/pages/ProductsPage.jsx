@@ -34,10 +34,8 @@ export default function ProductsPage() {
                     Live Product
                   </span>
                 </div>
-                <h2 className="display mt-4 mb-0 text-[clamp(2rem,1rem+2.5vw,3rem)]">
-                  {product.name}
-                </h2>
-                <p className="mt-2 mb-0 text-lg font-semibold text-default">{product.subtitle}</p>
+                <img src={product.logo} alt={product.name} className="mt-5 h-12 w-auto object-contain" />
+                <p className="mt-3 mb-0 text-lg font-semibold text-default">{product.subtitle}</p>
                 <p className="mt-4 mb-0 text-base leading-[1.8] text-subtle">{product.desc}</p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">

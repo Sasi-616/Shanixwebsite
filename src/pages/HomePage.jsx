@@ -257,8 +257,8 @@ export default function HomePage() {
                   <span className="size-3.5 rounded-full bg-primary" aria-hidden="true" />
                   <span className="text-sm font-semibold uppercase tracking-wider text-primary-darker">Featured Product</span>
                 </div>
-                <h3 className="display mt-3 mb-0 text-[2rem] sm:text-[2.5rem]">{product.name}</h3>
-                <p className="mt-2 mb-0 text-base font-semibold text-default">{product.subtitle}</p>
+                <img src={product.logo} alt={product.name} className="mt-4 h-11 w-auto object-contain" />
+                <p className="mt-3 mb-0 text-base font-semibold text-default">{product.subtitle}</p>
                 <p className="mt-3 mb-0 text-base leading-[1.7] text-subtle">{product.desc}</p>
                 <div className="mt-6 flex flex-wrap items-center gap-4">
                   <a href={product.url} target="_blank" rel="noopener noreferrer" className="btn btn-neutral gap-3">
