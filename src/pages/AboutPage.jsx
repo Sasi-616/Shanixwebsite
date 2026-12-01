@@ -52,6 +52,25 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
+
+        <div className="mt-12 rounded-[2rem] bg-white p-8 sm:p-10 flex flex-wrap items-center justify-between gap-6" data-reveal>
+          <div>
+            <p className="mb-1 text-xs font-semibold uppercase tracking-widest text-primary-darker">
+              Gov. Recognised
+            </p>
+            <h2 className="heading mb-0 text-2xl">MSME &amp; Udyam Registered Enterprise</h2>
+          </div>
+          <div className="flex flex-wrap items-center gap-6">
+            <div className="flex items-center gap-3 rounded-2xl bg-default px-5 py-3">
+              <img src="/images/shanix/partners/msme.svg" alt="MSME" className="h-9 w-auto object-contain" />
+              <span className="text-sm font-semibold text-default">MSME Recognised</span>
+            </div>
+            <div className="flex items-center gap-3 rounded-2xl bg-default px-5 py-3">
+              <img src="/images/shanix/partners/udyam.svg" alt="Udyam" className="h-9 w-auto rounded object-contain" />
+              <span className="text-sm font-semibold text-default">Udyam Registered</span>
+            </div>
+          </div>
+        </div>
       </section>
       <CtaBanner />
     </main>

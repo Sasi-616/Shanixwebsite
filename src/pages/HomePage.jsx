@@ -91,9 +91,17 @@ export default function HomePage() {
 
         <div className="flex flex-col items-center gap-x-[2.5rem] gap-y-5 text-center xl:col-start-1 xl:row-start-2 xl:flex-row xl:flex-wrap xl:self-end xl:text-left" data-reveal>
           <p className="mb-0 text-base xl:w-[11rem] leading-[1.4] font-medium tracking-[-0.02em]">
-            Official Partners &amp; Platforms
+            Official Partners &amp; Gov. Recognised
           </p>
           <ul className="mb-0 flex list-none flex-wrap items-center justify-center gap-5 ps-0 sm:gap-6">
+            <li className="flex items-center gap-1.5 text-sm font-semibold text-default">
+              <img src="/images/shanix/partners/msme.svg" alt="MSME Govt. of India" width="28" height="28" className="h-7 w-auto object-contain" />
+              MSME (Gov. Recognised)
+            </li>
+            <li className="flex items-center gap-1.5 text-sm font-semibold text-default">
+              <img src="/images/shanix/partners/udyam.svg" alt="Udyam Registration" width="28" height="28" className="h-7 w-auto rounded object-contain" />
+              Udyam Registered
+            </li>
             <li className="flex items-center gap-1.5 text-sm font-semibold text-default">
               <img src="/images/shanix/partners/razorpay.svg" alt="Razorpay" width="24" height="24" className="h-6 w-auto" />
               Razorpay
