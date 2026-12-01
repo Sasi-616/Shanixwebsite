@@ -268,3 +268,19 @@ export const BLOG_POSTS = [
   { tag: 'Article · Digital Growth', dot: 'bg-danger', title: 'Why AP Businesses Are Missing Out on Digital Growth — And How to Fix It', excerpt: 'A practical framework for taking regional businesses from zero online presence to consistent visibility and enquiries.' },
   { tag: 'Strategy · SEO & Meta Ads', dot: 'bg-secondary', title: 'Consistent Lead Generation for Food & Hospitality Using SEO & Meta Ads', excerpt: 'Combining organic search visibility with targeted Meta campaigns to build steady customer enquiries within budget.' },
 ];
+
+export const PRODUCTS = [
+  {
+    slug: 'flokwise',
+    name: 'Flokwise',
+    subtitle: 'India-First HR, Attendance & Payroll Software',
+    desc: 'Run error-free Indian payroll & HR in 5 minutes. Automated PF, ESI, PT, TDS, GPS attendance, and NEFT bank payout files at transparent flat pricing.',
+    url: 'https://flokwise.sasi-e-616.workers.dev/',
+    highlights: [
+      'Automated EPF, ESIC, PT & TDS compliance',
+      'GPS-verified attendance & shift tracking',
+      '1-click NEFT bank payout file generation',
+      'Continuously updated with Indian Government rules',
+    ],
+  },
+];

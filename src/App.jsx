@@ -6,6 +6,7 @@ import TeamPage from './pages/TeamPage';
 import TeamMemberPage from './pages/TeamMemberPage';
 import CareersPage from './pages/CareersPage';
 import ServicesPage from './pages/ServicesPage';
+import ProductsPage from './pages/ProductsPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import PortfolioPage from './pages/PortfolioPage';
 import IndustriesPage from './pages/IndustriesPage';
@@ -35,6 +36,9 @@ export default function App() {
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/services.html" element={<Navigate to="/services" replace />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
+
+          <Route path="/products" element={<ProductsPage />} />
+          <Route path="/products.html" element={<Navigate to="/products" replace />} />
 
           <Route path="/portfolio" element={<PortfolioPage />} />
           <Route path="/portfolio.html" element={<Navigate to="/portfolio" replace />} />

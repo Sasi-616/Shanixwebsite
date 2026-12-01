@@ -232,6 +232,51 @@ export default function Header() {
             </div>
           </div>
 
+          {/* Products Dropdown */}
+          <div
+            className="dropdown"
+            onPointerEnter={(e) => e.pointerType === 'mouse' && handleEnter('products')}
+            onPointerLeave={(e) => e.pointerType === 'mouse' && handleLeave()}
+          >
+            <button
+              type="button"
+              className="nav-trigger flex cursor-pointer items-center gap-2 py-2 text-[0.9375rem] font-medium tracking-[-0.02em] whitespace-nowrap text-default"
+              aria-expanded={openMenu === 'products'}
+              onClick={() => setOpenMenu(openMenu === 'products' ? null : 'products')}
+            >
+              Products <ChevronDownIcon />
+            </button>
+            <div className={`dropdown-menu mega-menu${openMenu === 'products' ? ' show' : ''}`}>
+              <div className="grid gap-1">
+                <a
+                  className="dropdown-item mega-item"
+                  href="https://flokwise.sasi-e-616.workers.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ '--i': 0 }}
+                >
+                  <span className="mega-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" className="shrink-0" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M9 3v18" /><path d="M9 12h12" /></svg>
+                  </span>
+                  <span className="min-w-0 grow">
+                    <span className="block font-semibold tracking-[-0.02em] text-default">Flokwise</span>
+                    <span className="mt-0.5 block text-sm whitespace-normal text-subtle">India-First HR, Attendance &amp; Payroll Software</span>
+                  </span>
+                  <ArrowRightIcon size={18} className="shrink-0 mega-arrow" />
+                </a>
+              </div>
+              <Link className="dropdown-item mega-item mega-promo panel-dark bg-[url(/images/bg-1.png)] bg-left" to="/products" style={{ '--i': 1 }}>
+                <span className="min-w-0 grow">
+                  <span className="block font-semibold tracking-[-0.02em]">Products by Shanix</span>
+                  <span className="mt-0.5 block text-sm whitespace-normal text-white/65">Explore software built by Shanix Digital Technologies</span>
+                </span>
+                <span className="mega-promo-btn">
+                  <ArrowRightIcon size={18} />
+                </span>
+              </Link>
+            </div>
+          </div>
+
           <Link to="/blog" className={navLinkClass('/blog')}>
             Blog
           </Link>
@@ -312,6 +357,7 @@ export default function Header() {
               )}
             </li>
             <li className="border-b border-subtle"><Link to="/portfolio" className="block py-4 text-lg font-medium text-default no-underline">Our Work</Link></li>
+            <li className="border-b border-subtle"><Link to="/products" className="block py-4 text-lg font-medium text-default no-underline">Products (Flokwise)</Link></li>
             <li className="border-b border-subtle"><Link to="/industries" className="block py-4 text-lg font-medium text-default no-underline">Industries</Link></li>
             <li className="border-b border-subtle"><Link to="/testimonials" className="block py-4 text-lg font-medium text-default no-underline">Testimonials</Link></li>
             <li className="border-b border-subtle"><Link to="/blog" className="block py-4 text-lg font-medium text-default no-underline">Blog</Link></li>

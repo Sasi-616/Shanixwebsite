@@ -105,6 +105,7 @@ export default function Footer() {
               <li><Link to="/team" className="text-subtle no-underline transition-colors hover:text-default">Our Team</Link></li>
               <li><Link to="/careers" className="text-subtle no-underline transition-colors hover:text-default">Careers</Link></li>
               <li><Link to="/services" className="text-subtle no-underline transition-colors hover:text-default">Services</Link></li>
+              <li><Link to="/products" className="text-subtle no-underline transition-colors hover:text-default">Products</Link></li>
               <li><Link to="/portfolio" className="text-subtle no-underline transition-colors hover:text-default">Our Work</Link></li>
               <li><Link to="/blog" className="text-subtle no-underline transition-colors hover:text-default">Blog</Link></li>
               <li><Link to="/contact" className="text-subtle no-underline transition-colors hover:text-default">Contact Us</Link></li>

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { BLOG_POSTS, INDUSTRIES, SERVICES } from '../data/shanixData';
+import { BLOG_POSTS, INDUSTRIES, PRODUCTS, SERVICES } from '../data/shanixData';
 import { ArrowRightIcon } from '../components/Icons';
 import PortfolioSection from '../components/PortfolioSection';
 import TestimonialsSection from '../components/TestimonialsSection';
@@ -228,6 +228,54 @@ export default function HomePage() {
                 <span className="btn btn-arrow pointer-events-none shrink-0 btn-outline-neutral group-hover/post:bg-ink group-hover/post:text-white" aria-hidden="true">
                   <ArrowRightIcon />
                 </span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* Products Developed by Shanix */}
+      <section id="products" className="mx-auto max-w-(--container-page) px-5 pt-4 pb-16 md:px-10 xl:px-20">
+        <div className="grid gap-8 lg:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_34.75rem] lg:gap-6" data-reveal>
+          <h2 className="heading mb-0 text-[clamp(2.25rem,1.5rem+2vw,3.125rem)] leading-[1.24]">
+            Products Developed by Shanix Digital Technologies.
+          </h2>
+          <div>
+            <p className="mb-0 text-base leading-[1.8] text-subtle">
+              In-house SaaS products engineered to simplify operations, compliance, and daily workflows for Indian businesses.
+            </p>
+            <Link to="/products" className="btn btn-outline-neutral mt-8 px-10">
+              Explore Products
+            </Link>
+          </div>
+        </div>
+        <div className="mt-10 grid gap-6">
+          {PRODUCTS.map((product) => (
+            <article key={product.slug} className="grid gap-8 rounded-[2rem] bg-white p-8 sm:p-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] items-center" data-reveal>
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="size-3.5 rounded-full bg-primary" aria-hidden="true" />
+                  <span className="text-sm font-semibold uppercase tracking-wider text-primary-darker">Featured Product</span>
+                </div>
+                <h3 className="display mt-3 mb-0 text-[2rem] sm:text-[2.5rem]">{product.name}</h3>
+                <p className="mt-2 mb-0 text-base font-semibold text-default">{product.subtitle}</p>
+                <p className="mt-3 mb-0 text-base leading-[1.7] text-subtle">{product.desc}</p>
+                <div className="mt-6 flex flex-wrap items-center gap-4">
+                  <a href={product.url} target="_blank" rel="noopener noreferrer" className="btn btn-neutral gap-3">
+                    Visit {product.name} <ArrowRightIcon />
+                  </a>
+                  <Link to="/products" className="link-underline text-default">Product Details</Link>
+                </div>
+              </div>
+              <div className="panel-dark rounded-3xl bg-[url(/images/bg-2.png)] p-6 sm:p-8">
+                <ul className="mb-0 space-y-2.5 ps-0 list-none text-sm leading-[1.6] text-white/85">
+                  {product.highlights.map((h) => (
+                    <li key={h} className="flex items-start gap-2.5">
+                      <span className="mt-1.5 size-2 shrink-0 rounded-full bg-primary" aria-hidden="true" />
+                      <span>{h}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </article>
           ))}
