@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { SERVICES } from '../data/shanixData';
+import { SERVICES, TOOL_LOGOS } from '../data/shanixData';
 import { ArrowRightIcon } from '../components/Icons';
 import FaqAccordion from '../components/FaqAccordion';
 import CtaBanner from '../components/CtaBanner';
@@ -67,9 +67,15 @@ export default function ServiceDetailPage() {
             </div>
             <div className="mt-8 pt-6 border-t border-white/15">
               <p className="mb-3 text-sm font-semibold text-primary">Tools &amp; Technologies</p>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2.5">
                 {service.tools.map((t) => (
-                  <span key={t} className="rounded-full bg-default px-4 py-2 text-sm font-semibold text-default">
+                  <span
+                    key={t}
+                    className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-default"
+                  >
+                    {TOOL_LOGOS[t] && (
+                      <img src={TOOL_LOGOS[t]} alt="" width="18" height="18" className="size-4.5 shrink-0 object-contain" />
+                    )}
                     {t}
                   </span>
                 ))}
